@@ -15,37 +15,37 @@
   <fusions unique="0" /><!--  -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="17">
-    <tag name="ADJ">141661</tag><!-- новый, первый, должен, российский, большой, нужный, последний, политический, главный, второй -->
+    <tag name="ADJ">141660</tag><!-- новый, первый, должен, российский, большой, нужный, последний, политический, главный, второй -->
     <tag name="ADP">140984</tag><!-- в, на, с, по, к, из, для, за, от, о -->
     <tag name="ADV">72913</tag><!-- так, уже, еще, как, более, очень, где, там, однако, сейчас -->
-    <tag name="AUX">13745</tag><!-- быть, бы -->
+    <tag name="AUX">13746</tag><!-- быть, бы -->
     <tag name="CCONJ">55143</tag><!-- и, а, но, или, ни, да, либо, причем, зато, только -->
     <tag name="DET">54748</tag><!-- этот, который, свой, весь, тот, такой, другой, его, наш, самый -->
-    <tag name="INTJ">231</tag><!-- о, ах, а, гм, ой, ох, эх, ура, хахаха, ага -->
-    <tag name="NOUN">362044</tag><!-- год, человек, время, страна, дело, жизнь, работа, власть, система, день -->
-    <tag name="NUM">17916</tag><!-- один, два, несколько, три, 1, 10, четыре, 20, 2, много -->
-    <tag name="PART">50473</tag><!-- не, и, же, только, даже, вот, ли, это, именно, лишь -->
-    <tag name="PRON">66151</tag><!-- он, я, это, они, то, мы, она, что, себя, всё -->
-    <tag name="PROPN">49419</tag><!-- Россия, Москва, США, Путин, СССР, Европа, Владимир, Германия, Александр, Сергей -->
+    <tag name="INTJ">229</tag><!-- о, ах, а, гм, ой, ох, эх, ура, хахаха, ага -->
+    <tag name="NOUN">362043</tag><!-- год, человек, время, страна, дело, жизнь, работа, власть, система, день -->
+    <tag name="NUM">17918</tag><!-- один, два, несколько, три, 1, 10, четыре, 20, 2, много -->
+    <tag name="PART">50475</tag><!-- не, и, же, только, даже, вот, ли, это, именно, лишь -->
+    <tag name="PRON">66149</tag><!-- он, я, это, они, то, мы, она, что, себя, всё -->
+    <tag name="PROPN">49418</tag><!-- Россия, Москва, США, Путин, СССР, Европа, Владимир, Германия, Александр, Сергей -->
     <tag name="PUNCT">280644</tag><!-- ,, ., ", -, :, ?, ), (, !, … -->
     <tag name="SCONJ">28532</tag><!-- что, как, если, чтобы, когда, то, чем, хотя, поскольку, пока -->
     <tag name="SYM">1270</tag><!-- %, $, №, °, €, +, =, x, №№, £ -->
-    <tag name="VERB">176142</tag><!-- мочь, быть, стать, говорить, сказать, можно, иметь, знать, идти, нет -->
-    <tag name="X">3543</tag><!-- MBA, the, of, ButtKicker, Facebook, FIA, Iridium, and, RoboCup, Apple -->
+    <tag name="VERB">176143</tag><!-- мочь, быть, стать, говорить, сказать, можно, иметь, знать, идти, нет -->
+    <tag name="X">3544</tag><!-- MBA, the, of, ButtKicker, Facebook, FIA, Iridium, and, RoboCup, Apple -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
   <feats unique="84">
-    <feat name="Abbr" value="Yes" upos="ADJ,ADV,DET,NOUN,PRON,PROPN,VERB,X">7074</feat><!-- СССР, в., А., РФ, РАН, США, м., с., ВВП, СМИ -->
-    <feat name="Animacy" value="Anim" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">80446</feat><!-- кто, человек, людей, люди, человека, никто, все, президента, всех, детей -->
+    <feat name="Abbr" value="Yes" upos="ADJ,ADV,DET,NOUN,PRON,PROPN,VERB,X">7071</feat><!-- СССР, в., А., РФ, РАН, США, м., с., ВВП, СМИ -->
+    <feat name="Animacy" value="Anim" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">80450</feat><!-- кто, человек, людей, люди, человека, никто, все, президента, всех, детей -->
     <feat name="Animacy" value="Inan" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">369115</feat><!-- это, что, года, время, то, России, все, лет, того, году -->
     <feat name="Aspect" value="Imp" upos="VERB">92814</feat><!-- может, могут, нет, является, говорит, мог, стоит, делать, идет, имеет -->
     <feat name="Aspect" value="Perf" upos="ADJ,VERB">75791</feat><!-- сказал, стал, стали, стало, сказать, сделать, стала, удалось, заявил, получить -->
-    <feat name="Case" value="Acc" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">119604</feat><!-- время, его, это, все, что, их, то, ее, себя, раз -->
-    <feat name="Case" value="Dat" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">36795</feat><!-- мне, ему, нам, себе, им, тому, ей, этому, словам, всем -->
+    <feat name="Case" value="Acc" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">119606</feat><!-- время, его, это, все, что, их, то, ее, себя, раз -->
+    <feat name="Case" value="Dat" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">36793</feat><!-- мне, ему, нам, себе, им, тому, ей, этому, словам, всем -->
     <feat name="Case" value="Gen" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">194915</feat><!-- года, того, лет, этого, нас, России, них, всего, ничего, его -->
     <feat name="Case" value="Ins" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">54795</feat><!-- тем, образом, собой, таким, ним, этим, помощью, одним, ними, своим -->
-    <feat name="Case" value="Loc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">67664</feat><!-- том, этом, году, России, случае, самом, числе, результате, стране, деле -->
-    <feat name="Case" value="Nom" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">194946</feat><!-- он, я, это, мы, они, все, она, что, которые, то -->
+    <feat name="Case" value="Loc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">67663</feat><!-- том, этом, году, России, случае, самом, числе, результате, стране, деле -->
+    <feat name="Case" value="Nom" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">194948</feat><!-- он, я, это, мы, они, все, она, что, которые, то -->
     <feat name="Case" value="Par" upos="NOUN">176</feat><!-- разу, толку, виду, народу, чаю, ходу, коньяку, дому, полу, голоду -->
     <feat name="Case" value="Voc" upos="NOUN,PROPN">34</feat><!-- господи, боже, Ангеле, Володь, Дядьку, Паш, Саш, Серег, Тань, Теть -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV,NUM">7437</feat><!-- более, больше, менее, лучше, меньше, скорее, раньше, дальше, выше, чаще -->
@@ -53,7 +53,7 @@
     <feat name="Degree" value="Sup" upos="ADJ,ADV">1407</feat><!-- наиболее, ближайшие, дальнейшем, ближайшее, высшее, дальнейшее, дальнейшего, важнейших, лучшее, крупнейших -->
     <feat name="ExtPos" value="ADJ" upos="ADV">19</feat><!-- так, т. -->
     <feat name="ExtPos" value="ADP" upos="ADP,ADV,DET,PRON">2766</feat><!-- в, во, по, с, за, со, вплоть, при, наравне, кроме -->
-    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,DET,NOUN,NUM,PART,PRON,SCONJ,VERB">4186</feat><!-- в, как, все, до, прежде, несмотря, хотя, тем, так, вряд -->
+    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,DET,NOUN,NUM,PART,PRON,SCONJ,VERB">4187</feat><!-- в, как, все, до, прежде, несмотря, хотя, тем, так, вряд -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ,PART,PRON,SCONJ,VERB">2080</feat><!-- то, но, а, так, не, да, в, т., или, хоть -->
     <feat name="ExtPos" value="DET" upos="DET,PRON">29</feat><!-- что, каких, какую, какого, какой-то, какие, какими, какое, какой, такие -->
     <feat name="ExtPos" value="INTJ" upos="INTJ,PART">3</feat><!-- Ай, Ей, Ну -->
@@ -63,9 +63,9 @@
     <feat name="ExtPos" value="PRON" upos="DET,NUM,PRON">291</feat><!-- друг, один, одна, сам, сама, кого, сами, что, само, кем -->
     <feat name="ExtPos" value="SCONJ" upos="ADP,ADV,PART,PRON,SCONJ">1566</feat><!-- потому, так, как, то, тем, прежде, тогда, с, по, в -->
     <feat name="ExtPos" value="VERB" upos="ADP,ADV,PART,PRON,VERB">234</feat><!-- представляет, представляют, представить, все, представляли, представлял, представляла, Да, не, представлять -->
-    <feat name="Foreign" value="Yes" upos="ADJ,NOUN,PART,PROPN,VERB,X">3841</feat><!-- MBA, the, of, ButtKicker, Facebook, FIA, Iridium, бен, and, RoboCup -->
+    <feat name="Foreign" value="Yes" upos="ADJ,NOUN,PART,PROPN,VERB,X">3838</feat><!-- MBA, the, of, ButtKicker, Facebook, FIA, Iridium, бен, and, RoboCup -->
     <feat name="Gender" value="Fem" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">204177</feat><!-- она, России, была, ее, этой, жизни, власти, которая, страны, своей -->
-    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">286866</feat><!-- он, был, его, года, лет, году, который, этот, один, ему -->
+    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">286869</feat><!-- он, был, его, года, лет, году, который, этот, один, ему -->
     <feat name="Gender" value="Neut" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">142927</feat><!-- это, было, что, то, все, время, том, того, этом, тем -->
     <feat name="InflClass" value="Ind" upos="NOUN,PROPN">4903</feat><!-- евро, Гаянэ, кино, интервью, радио, метро, Чарли, Али, Гран-при, ОПЕК -->
     <feat name="Mood" value="Cnd" upos="AUX,SCONJ">3461</feat><!-- бы, чтобы, чтоб, б -->
@@ -73,7 +73,7 @@
     <feat name="Mood" value="Ind" upos="AUX,VERB">120295</feat><!-- было, был, есть, может, были, будет, была, сказал, могут, нет -->
     <feat name="NameType" value="Com" upos="PROPN">4585</feat><!-- РАН, МГУ, ЦК, ООН, ВТО, КПСС, Формулы, НАТО, ФСБ, МВД -->
     <feat name="NameType" value="Geo" upos="PROPN">16540</feat><!-- России, СССР, Россия, Москве, Москвы, РФ, Германии, Россию, США, Европе -->
-    <feat name="NameType" value="Giv" upos="PROPN">10335</feat><!-- Владимир, Сергей, Александр, В., А., Борис, Николай, Александра, Илья, Андрей -->
+    <feat name="NameType" value="Giv" upos="PROPN">10338</feat><!-- Владимир, Сергей, Александр, В., А., Борис, Николай, Александра, Илья, Андрей -->
     <feat name="NameType" value="Oth" upos="PROPN">105</feat><!-- Октября, Средневековья, Сопротивления, Голодомор, Ковид, Оскар, Реформации, Средневековье, Галунгана, Майдана -->
     <feat name="NameType" value="Pat" upos="PROPN">1695</feat><!-- А., В., Ильич, Васильевна, С., И., М., Иванович, Н., Еремеевич -->
     <feat name="NameType" value="Pro" upos="PROPN">787</feat><!-- НИ, Сети, Фобос-Грунт, МК, РБК, НГ, КОС, МКС, Су, Фобос -->
@@ -81,14 +81,14 @@
     <feat name="NameType" value="Sur" upos="PROPN">14081</feat><!-- Путин, Путина, Галилей, Медведев, Монахов, Гарусов, Медведева, Галилея, Сталин, Гитлер -->
     <feat name="NameType" value="Zoo" upos="PROPN">66</feat><!-- Лис, Юма, Шелоб, Машук, Лиса, Лисом, Чаня, Алмаз, Банга, Бим -->
     <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">228911</feat><!-- мы, они, все, были, которые, их, лет, нас, них, эти -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">571309</feat><!-- это, он, я, было, что, был, его, она, то, может -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">571312</feat><!-- это, он, я, было, что, был, его, она, то, может -->
     <feat name="NumForm" value="Combi" upos="ADJ,NUM">993</feat><!-- 90-х, 1990-х, 90-е, 80-х, 70-х, 60-х, 1980-х, 2000-х, 1970-х, 50-х -->
-    <feat name="NumForm" value="Digit" upos="ADJ,NUM">12393</feat><!-- 1, 10, 20, 2, 15, 5, 3, 30, 4, 6 -->
-    <feat name="NumForm" value="Roman" upos="ADJ,NUM">716</feat><!-- XX, XIX, пол, II, XXI, XVIII, I, III, XVII, XIII -->
+    <feat name="NumForm" value="Digit" upos="ADJ,NUM">12396</feat><!-- 1, 10, 20, 2, 15, 5, 3, 30, 4, 6 -->
+    <feat name="NumForm" value="Roman" upos="ADJ,NUM">714</feat><!-- XX, XIX, пол, II, XXI, XVIII, I, III, XVII, XIII -->
     <feat name="NumForm" value="Word" upos="ADJ,NUM">9420</feat><!-- один, несколько, два, три, одной, двух, две, одного, одна, четыре -->
-    <feat name="NumType" value="Card" upos="NUM">17739</feat><!-- один, несколько, два, три, одной, 1, 10, двух, две, 20 -->
+    <feat name="NumType" value="Card" upos="NUM">17741</feat><!-- один, несколько, два, три, одной, 1, 10, двух, две, 20 -->
     <feat name="NumType" value="Frac" upos="NUM">102</feat><!-- пол, полтора, полторы -->
-    <feat name="NumType" value="Ord" upos="ADJ">5607</feat><!-- XX, XIX, 2003, 2004, 2008, 2001, 2002, 2010, 2000, 2007 -->
+    <feat name="NumType" value="Ord" upos="ADJ">5606</feat><!-- XX, XIX, 2003, 2004, 2008, 2001, 2002, 2010, 2000, 2007 -->
     <feat name="NumType" value="Sets" upos="NUM">74</feat><!-- оба, обе, обеих, обоих, обеим, обеими, обоим -->
     <feat name="Person" value="1" upos="AUX,PRON,VERB">18675</feat><!-- я, мы, мне, нас, меня, нам, думаю, знаю, скажем, могу -->
     <feat name="Person" value="2" upos="AUX,PRON,VERB">6241</feat><!-- вы, ты, вас, вам, тебя, тебе, вами, знаете, можете, будь -->
@@ -102,15 +102,15 @@
     <feat name="PronType" value="Int" upos="ADV,DET,PRON">1352</feat><!-- как, почему, где, зачем, куда, что, откуда, когда, насколько, каково -->
     <feat name="PronType" value="Int,Rel" upos="DET,PRON">4810</feat><!-- что, кто, чем, чего, какой, какие, кого, кому, какая, каким -->
     <feat name="PronType" value="Neg" upos="ADV,DET,PRON">2605</feat><!-- ничего, никто, никогда, никаких, никак, никакого, никого, никакой, никому, ничем -->
-    <feat name="PronType" value="Prs" upos="DET,PRON">53760</feat><!-- он, я, его, мы, их, они, она, ее, мне, нас -->
+    <feat name="PronType" value="Prs" upos="DET,PRON">53758</feat><!-- он, я, его, мы, их, они, она, ее, мне, нас -->
     <feat name="PronType" value="Rcp" upos="PRON">522</feat><!-- друг, друга, другу, другом, друге, дружку, дружке -->
     <feat name="PronType" value="Rel" upos="ADV,DET,PRON">10356</feat><!-- которые, который, как, где, которых, которая, которой, которого, которое, которую -->
     <feat name="PronType" value="Tot" upos="ADV,DET,PRON">19227</feat><!-- все, более, всех, всего, больше, других, другой, всегда, многие, всем -->
-    <feat name="Reflex" value="Yes" upos="DET,PRON">6845</feat><!-- себя, себе, своей, свою, свои, своих, своего, собой, свой, свое -->
+    <feat name="Reflex" value="Yes" upos="DET,PRON">6843</feat><!-- себя, себе, своей, свою, свои, своих, своего, собой, свой, свое -->
     <feat name="Tense" value="Fut" upos="AUX,VERB">8134</feat><!-- будет, станет, придется, скажем, сможет, будут, смогут, удастся, пойдет, окажется -->
     <feat name="Tense" value="Past" upos="ADJ,AUX,VERB">84814</feat><!-- было, был, были, была, сказал, стал, стали, стало, мог, стала -->
     <feat name="Tense" value="Pres" upos="AUX,VERB">57142</feat><!-- есть, может, будет, могут, нет, будут, является, говорит, стоит, идет -->
-    <feat name="Typo" value="Yes" upos="ADJ,ADV,DET,INTJ,NOUN,PRON,PROPN,VERB">21</feat><!-- Вер-монт, Ка-ак, Ка-шель, Мда-а, С-стоит, Се-ле-вый, Та-ак, господсти, зе-е-млю, ин-те-ресное -->
+    <feat name="Typo" value="Yes" upos="ADJ,ADV,DET,INTJ,NOUN,PRON,PROPN,VERB">22</feat><!-- Вер-монт, Ка-ак, Ка-шель, Мда-а, С-стоит, Се-ле-вый, Та-ак, господсти, зе-е-млю, ин-те-ресное -->
     <feat name="Variant" value="Short" upos="ADJ,DET,VERB">19362</feat><!-- нужно, должны, должен, должна, известно, невозможно, необходимо, должно, важно, трудно -->
     <feat name="VerbForm" value="Conv" upos="AUX,VERB">5952</feat><!-- говоря, начиная, будучи, судя, глядя, учитывая, зная, исходя, имея, пытаясь -->
     <feat name="VerbForm" value="Fin" upos="AUX,VERB">121928</feat><!-- было, был, есть, может, были, будет, была, сказал, могут, нет -->
@@ -121,54 +121,55 @@
     <feat name="Voice" value="Pass" upos="ADJ,VERB">19220</feat><!-- говорится, связано, считается, используется, написано, связаны, сделано, сказано, принято, связанных -->
   </feats>
   <!-- Statistics of universal dependency relations. -->
-  <deps unique="48">
-    <dep name="acl">18037</dep>
+  <deps unique="49">
+    <dep name="acl">18062</dep>
     <dep name="acl:relcl">9619</dep>
-    <dep name="advcl">15639</dep>
-    <dep name="advmod">105752</dep>
-    <dep name="amod">115322</dep>
-    <dep name="appos">13008</dep>
+    <dep name="advcl">15645</dep>
+    <dep name="advmod">105751</dep>
+    <dep name="amod">115325</dep>
+    <dep name="appos">13007</dep>
     <dep name="aux">3205</dep>
     <dep name="aux:pass">3407</dep>
-    <dep name="case">139684</dep>
+    <dep name="case">139658</dep>
     <dep name="cc">56546</dep>
-    <dep name="ccomp">8651</dep>
-    <dep name="compound">1749</dep>
-    <dep name="conj">72469</dep>
-    <dep name="cop">7101</dep>
+    <dep name="ccomp">8653</dep>
+    <dep name="compound">1750</dep>
+    <dep name="conj">72472</dep>
+    <dep name="cop">7102</dep>
     <dep name="csubj">8243</dep>
     <dep name="csubj:pass">221</dep>
     <dep name="dep">5</dep>
-    <dep name="det">42186</dep>
+    <dep name="det">42177</dep>
     <dep name="discourse">437</dep>
     <dep name="dislocated">19</dep>
     <dep name="expl">1009</dep>
-    <dep name="fixed">13645</dep>
+    <dep name="fixed">13672</dep>
     <dep name="flat">1235</dep>
-    <dep name="flat:foreign">1163</dep>
-    <dep name="flat:name">7702</dep>
+    <dep name="flat:foreign">1156</dep>
+    <dep name="flat:name">7704</dep>
     <dep name="iobj">16315</dep>
-    <dep name="list">122</dep>
-    <dep name="mark">26473</dep>
-    <dep name="nmod">122975</dep>
-    <dep name="nsubj">102223</dep>
+    <dep name="list">124</dep>
+    <dep name="mark">26472</dep>
+    <dep name="nmod">123100</dep>
+    <dep name="nmod:float">6</dep>
+    <dep name="nmod:pronmod">252</dep>
+    <dep name="nsubj">102222</dep>
     <dep name="nsubj:outer">11</dep>
     <dep name="nsubj:pass">9505</dep>
-    <dep name="nummod">10184</dep>
-    <dep name="nummod:gov">3639</dep>
-    <dep name="obj">54877</dep>
-    <dep name="obl">83667</dep>
+    <dep name="nummod">10180</dep>
+    <dep name="nummod:gov">3662</dep>
+    <dep name="obj">54878</dep>
+    <dep name="obl">83506</dep>
     <dep name="obl:agent">2529</dep>
-    <dep name="obl:depict">225</dep>
-    <dep name="obl:float">753</dep>
-    <dep name="obl:pronmod">250</dep>
-    <dep name="obl:tmod">13950</dep>
+    <dep name="obl:depict">227</dep>
+    <dep name="obl:float">745</dep>
+    <dep name="obl:tmod">13931</dep>
     <dep name="orphan">1480</dep>
-    <dep name="parataxis">19240</dep>
+    <dep name="parataxis">19244</dep>
     <dep name="parataxis:discourse">12109</dep>
     <dep name="punct">280644</dep>
     <dep name="root">87337</dep>
     <dep name="vocative">496</dep>
-    <dep name="xcomp">20501</dep>
+    <dep name="xcomp">20504</dep>
   </deps>
 </treebank>

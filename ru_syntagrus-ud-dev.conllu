@@ -6256,10 +6256,10 @@
 11	входил	входить	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	6	acl:relcl	6:acl:relcl	_
 12	в	в	ADP	_	_	13	case	13:case	_
 13	группу	группа	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	11	obl	11:obl:в:acc	_
-14	во	во	ADP	_	ExtPos=ADP	13	case	13:case	_
+14	во	во	ADP	_	ExtPos=ADP	17	case	17:case	_
 15	главе	глава	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	14	fixed	14:fixed	_
-16	с	с	ADP	_	_	17	case	17:case	_
-17	геологом	геолог	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	14	obl	14:obl:с:ins	_
+16	с	с	ADP	_	_	14	fixed	14:fixed	_
+17	геологом	геолог	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	13	nmod	13:nmod:во_главе_с:ins	_
 18	К.	К	PROPN	_	Abbr=Yes|NameType=Giv	17	appos	17:appos	_
 19	Пристли	Пристли	PROPN	_	Animacy=Anim|Case=Ins|Gender=Masc|InflClass=Ind|NameType=Sur|Number=Sing	18	flat:name	18:flat	SpaceAfter=No
 20	,	,	PUNCT	_	_	21	punct	21:punct	_
@@ -12177,7 +12177,7 @@
 12	открыв	открыть	VERB	_	Aspect=Perf|Tense=Past|VerbForm=Conv|Voice=Act	7	advcl	7:advcl	_
 13	перед	перед	ADP	_	_	18	case	18:case	_
 14	нашим	наш	DET	_	Case=Ins|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs	18	det	18:det	_
-15	мало	мало	NUM	_	Case=Nom|NumForm=Word|NumType=Card	16	obl:pronmod	16:obl:pronmod	_
+15	мало	мало	NUM	_	Case=Nom|NumForm=Word|NumType=Card	16	nmod:pronmod	16:nmod:pronmod	_
 16	что	что	PRON	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	17	obj	17:obj	_
 17	замечающим	замечать	VERB	_	Aspect=Imp|Case=Ins|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	18	acl	18:acl	_
 18	взором	взор	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	12	obl	12:obl:перед:ins	_
@@ -20263,7 +20263,7 @@
 10	и	и	CCONJ	_	_	12	cc	12:cc	_
 11	радостно	радостно	ADV	_	Degree=Pos	12	advmod	12:advmod	_
 12	протягивал	протягивать	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	7	conj	0:root|7:conj	_
-13	неясно	неясный	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	14	obl	14:obl	_
+13	неясно	неясный	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	14	nmod:pronmod	14:nmod:pronmod	_
 14	кому	кто	PRON	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing|PronType=Int,Rel	12	iobj	12:iobj	_
 15	свой	свой	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	16	det	16:det	_
 16	чулок	чулок	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	12	obj	12:obj	SpaceAfter=No
@@ -21625,7 +21625,7 @@
 19	то	то	PRON	_	Animacy=Inan|Case=Nom|ExtPos=CCONJ|Gender=Neut|Number=Sing|PronType=Dem	21	cc	21:cc	_
 20	есть	быть	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	fixed	19:fixed	_
 21	болтал	болтать	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	17	conj	9:acl:что|17:conj	_
-22	неведомо	неведомый	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	23	obl:pronmod	23:obl:pronmod	_
+22	неведомо	неведомый	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	23	nmod:pronmod	23:nmod:pronmod	_
 23	что	что	PRON	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing|PronType=Int,Rel	21	obj	21:obj	SpaceAfter=No
 24	,	,	PUNCT	_	_	25	punct	25:punct	_
 25	лишнее	лишний	ADJ	_	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	23	amod	23:amod	SpaceAfter=No
@@ -23572,7 +23572,7 @@
 7	ссорились	ссориться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Mid	1	conj	0:root|1:conj	_
 8	и	и	CCONJ	_	_	9	cc	9:cc	_
 9	разбегались	разбегаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Mid	1	conj	0:root|1:conj	_
-10	кто	кто	PRON	_	Animacy=Anim|Case=Nom|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Rel	11	obl:pronmod	11:obl:pronmod	_
+10	кто	кто	PRON	_	Animacy=Anim|Case=Nom|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Rel	11	nmod:pronmod	11:nmod:pronmod	_
 11	куда	куда	ADV	_	Degree=Pos|PronType=Rel	9	advmod	9:advmod	pos="ADVPRO"|SpaceAfter=No
 12	:	:	PUNCT	_	_	13	punct	9:punct	_
 13	жена	жена	NOUN	_	Animacy=Anim|Case=Nom|Gender=Fem|Number=Sing	9	parataxis	14.1:nsubj	_
@@ -27269,7 +27269,7 @@
 12	могло	мочь	VERB	_	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
 13	быть	быть	AUX	_	VerbForm=Inf|Voice=Act	16	cop	16:cop	_
 14	как	как	ADV	_	Degree=Pos|PronType=Rel	16	advmod	16:advmod	pos="ADVPRO"|_
-15	угодно	угодно	ADV	_	Degree=Pos	14	obl:pronmod	14:obl:pronmod	_
+15	угодно	угодно	ADV	_	Degree=Pos	14	nmod:pronmod	14:nmod:pronmod	_
 16	плохо	плохой	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	12	obl	12:obl	SpaceAfter=No
 17	,	,	PUNCT	_	_	22	punct	22:punct	_
 18	но	но	CCONJ	_	_	22	cc	22:cc	_
@@ -28794,7 +28794,7 @@
 28	,	,	PUNCT	_	_	31	punct	31:punct	_
 29	в	в	ADP	_	_	30	case	30:case	_
 30	я-му	яма	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	31	obl	31:obl:в:acc	_
-31	бух	бух	INTJ	_	_	17	conj	7:parataxis|17:conj	SpaceAfter=No
+31	бух	бух	VERB	_	_	17	conj	7:parataxis|17:conj	SpaceAfter=No
 32	!	!	PUNCT	_	_	31	punct	31:punct	SpaceAfter=No
 33	"	"	PUNCT	_	_	17	punct	17:punct	_
 34	-	-	PUNCT	_	_	36	punct	36:punct	_
@@ -29316,7 +29316,7 @@
 18	отца	отец	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	17	nmod	17:nmod:gen	SpaceAfter=No
 19	,	,	PUNCT	_	_	33	punct	33:punct	_
 20	кем-то	кто-то	PRON	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing|PronType=Ind	24	obl:agent	24:obl:ins	_
-21	неведомо	неведомый	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	22	obl:pronmod	22:obl:pronmod	_
+21	неведомо	неведомый	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	22	nmod:pronmod	22:nmod:pronmod	_
 22	кем	кто	PRON	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing|PronType=Int,Rel	20	nmod	20:nmod:ins	SpaceAfter=No
 23	,	,	PUNCT	_	_	20	punct	20:punct	_
 24	любимой	любить	VERB	_	Aspect=Imp|Case=Gen|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	33	acl	33:acl	SpaceAfter=No
@@ -30972,7 +30972,7 @@
 25	части	часть	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	23	parataxis	23:parataxis	SpaceAfter=No
 26	,	,	PUNCT	_	_	27	punct	27:punct	_
 27	куске	кусок	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	25	conj	23:parataxis|25:conj	_
-28	общего	общий	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	29	obl	29:obl:gen	_
+28	общего	общий	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	29	amod	29:amod	_
 29	пирога	пирог	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	27	nmod	27:nmod:gen	SpaceAfter=No
 30	,	,	PUNCT	_	_	33	punct	33:punct	_
 31	а	а	CCONJ	_	_	33	cc	33:cc	_
@@ -33472,7 +33472,7 @@
 96	быть	быть	AUX	_	VerbForm=Inf|Voice=Act	98	cop	98:cop	_
 97	на	на	ADP	_	_	98	case	98:case	_
 98	ком	кто	PRON	_	Animacy=Anim|Case=Loc|Gender=Masc|Number=Sing|PronType=Int,Rel	95	obl	95:obl:на:loc	_
-99	попало	попасть	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	98	obl:pronmod	98:obl:pronmod	_
+99	попало	попасть	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	98	nmod:pronmod	98:nmod:pronmod	_
 100	белой	белый	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	101	amod	101:amod	_
 101	рубашки	рубашка	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	95	nsubj	95:nsubj	_
 102	-	-	PUNCT	_	_	108	punct	108:punct	_
@@ -36489,7 +36489,7 @@
 26	денег	деньги	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	25	obj	25:obj	SpaceAfter=No
 27	,	,	PUNCT	_	_	28	punct	28:punct	_
 28	где	где	ADV	_	Degree=Pos|PronType=Rel	25	advmod	25:advmod	pos="ADVPRO"|_
-29	хотите	хотеть	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	28	obl:pronmod	28:obl:pronmod	SpaceAfter=No
+29	хотите	хотеть	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	28	nmod:pronmod	28:nmod:pronmod	SpaceAfter=No
 30	.	.	PUNCT	_	_	5	punct	5:punct	_
 
 # sent_id = 2006Byudzhet.xml_32
@@ -41739,7 +41739,7 @@
 20	своих	свой	DET	_	Case=Loc|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	21	det	21:det	_
 21	лабораториях	лаборатория	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	17	obl	17:obl:в:loc	SpaceAfter=No
 22	,	,	PUNCT	_	_	17	punct	25:punct	_
-23	мало	мало	NUM	_	Case=Nom|NumForm=Word|NumType=Card	24	obl:pronmod	24:obl:pronmod	_
+23	мало	мало	NUM	_	Case=Nom|NumForm=Word|NumType=Card	24	nmod:pronmod	24:nmod:pronmod	_
 24	кто	кто	PRON	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	25	nsubj	25:nsubj	_
 25	понимает	понимать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	4:advcl:что|11:conj	SpaceAfter=No
 26	.	.	PUNCT	_	_	4	punct	4:punct	_
@@ -41842,10 +41842,10 @@
 11	гражданскому	гражданский	ADJ	_	Case=Dat|Degree=Pos|Gender=Neut|Number=Sing	12	amod	12:amod	_
 12	обществу	общество	NOUN	_	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	9	conj	7:nmod:к:dat|9:conj	SpaceAfter=No
 13	,	,	PUNCT	_	_	14	punct	14:punct	_
-14	важный	важный	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	amod	7:amod	_
+14	важный	важный	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	acl	7:acl	_
 15	и	и	CCONJ	_	_	16	cc	16:cc	_
 16	отрадный	отрадный	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	14	conj	7:amod|14:conj	_
-17	сам	сам	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Emp	7	obl:float	7:obl:nom	_
+17	сам	сам	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Emp	14	obl:float	14:obl:nom	_
 18	по	по	ADP	_	_	19	case	19:case	_
 19	себе	себя	PRON	_	Case=Dat|PronType=Prs|Reflex=Yes	17	nmod	17:nmod:по:dat	SpaceAfter=No
 20	.	.	PUNCT	_	_	3	punct	3:punct	_
@@ -43326,7 +43326,7 @@
 17	гонителей	гонитель	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	8	conj	5:nmod:на:acc|8:conj|23:nmod	_
 18	чего	что	PRON	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing|PronType=Int,Rel	17	nmod	17:nmod:gen	_
 19	ни	ни	PART	_	Polarity=Neg	20	advmod	20:advmod	_
-20	попадя	попадя	ADV	_	Degree=Pos	18	obl:pronmod	18:obl:pronmod	SpaceAfter=No
+20	попадя	попадя	ADV	_	Degree=Pos	18	nmod:pronmod	18:nmod:pronmod	SpaceAfter=No
 21	,	,	PUNCT	_	_	24	punct	24:punct	_
 22	чьи	чей	DET	_	Case=Acc|Number=Plur|PronType=Int,Rel	23	det	17:ref	_
 23	чаяния	чаяние	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	24	obj	24:obj	_
@@ -53075,7 +53075,7 @@
 6	"	"	PUNCT	_	_	5	punct	5:punct	_
 7	делались	делать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	0:root	_
 8	в	в	ADP	_	_	9	case	9:case	_
-9	основном	основной	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	11	obl	11:obl:в:loc	_
+9	основном	основной	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	11	nmod	11:nmod:в:loc	_
 10	из	из	ADP	_	_	11	case	11:case	_
 11	дерева	дерево	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	7	obl	7:obl:из:gen	SpaceAfter=No
 12	,	,	PUNCT	_	_	13	punct	13:punct	_
@@ -55690,7 +55690,7 @@
 8	может	мочь	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	0:root|3:conj	_
 9	снижаться	снижаться	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Mid	8	xcomp	8:xcomp	_
 10	сколько	сколько	ADV	_	Degree=Pos	9	advmod	9:advmod	_
-11	угодно	угодно	ADV	_	Degree=Pos	10	obl:pronmod	10:obl:pronmod	SpaceAfter=No
+11	угодно	угодно	ADV	_	Degree=Pos	10	nmod:pronmod	10:nmod:pronmod	SpaceAfter=No
 12	.	.	PUNCT	_	_	3	punct	3:punct	_
 
 # sent_id = 2009Eto_tolko_nachalo.xml_24
@@ -59813,7 +59813,7 @@
 45	внешности	внешность	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	44	nmod	44:nmod:gen	_
 46	зависят	зависеть	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	conj	9:acl:что|20:conj	_
 47	в	в	ADP	_	_	48	case	48:case	_
-48	основном	основной	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	50	obl	50:obl:в:loc	_
+48	основном	основной	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	50	nmod	50:nmod:в:loc	_
 49	от	от	ADP	_	_	50	case	50:case	_
 50	деталей	деталь	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	46	obl	46:obl:от:gen	_
 51	строения	строение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	50	nmod	50:nmod:gen	_
@@ -60366,7 +60366,7 @@
 3	не	не	PART	_	Polarity=Neg	4	advmod	4:advmod	_
 4	исследуют	исследовать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	_
 5	визуальность	визуальность	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	4	obj	4:obj	_
-6	саму	сам	DET	_	Case=Acc|Gender=Fem|Number=Sing|PronType=Emp	5	obl:float	5:obl:dat	_
+6	саму	сам	DET	_	Case=Acc|Gender=Fem|Number=Sing|PronType=Emp	5	acl	5:acl	_
 7	по	по	ADP	_	_	8	case	8:case	_
 8	себе	себя	PRON	_	Case=Dat|PronType=Prs|Reflex=Yes	6	nmod	6:nmod:по:dat	SpaceAfter=No
 9	,	,	PUNCT	_	_	11	punct	11:punct	_
@@ -62771,7 +62771,7 @@
 # sent_id = 2012Fotograf_Vladimir_Mishukov_Sindrom_Platona.xml_144
 # text = И редко кто скажет: человек - это душа.
 1	И	и	CCONJ	_	_	4	cc	4:cc	_
-2	редко	редко	ADV	_	Degree=Pos	3	obl:pronmod	3:obl:pronmod	_
+2	редко	редко	ADV	_	Degree=Pos	3	nmod:pronmod	3:nmod:pronmod	_
 3	кто	кто	PRON	_	Animacy=Anim|Case=Nom|PronType=Int,Rel	4	nsubj	4:nsubj	_
 4	скажет	сказать	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
 5	:	:	PUNCT	_	_	9	punct	4:punct	_
@@ -65370,7 +65370,7 @@
 # text = Он вообще много чего понимал.
 1	Он	он	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	5:nsubj	_
 2	вообще	вообще	ADV	_	Degree=Pos	5	advmod	5:advmod	_
-3	много	много	ADV	_	Degree=Pos	4	obl:pronmod	4:obl:pronmod	_
+3	много	много	ADV	_	Degree=Pos	4	nmod:pronmod	4:nmod:pronmod	_
 4	чего	что	PRON	_	Animacy=Inan|Case=Gen|PronType=Int,Rel	5	obj	5:obj	_
 5	понимал	понимать	VERB	_	Aspect=Imp|Gender=Masc|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
 6	.	.	PUNCT	_	_	5	punct	5:punct	_
@@ -69500,8 +69500,8 @@
 5.1	_	_	_	_	_	_	_	0:root|1:conj	_
 6	притом	притом	ADV	_	Degree=Pos|PronType=Dem	10	advmod	10:advmod	pos="ADVPRO"|_
 7	с	с	ADP	_	_	10	case	10:case	_
-8	какой	какой	DET	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Int,Rel	10	det	10:det	_
-9	угодно	угодно	ADV	_	Degree=Pos	8	obl:pronmod	8:obl:pronmod	_
+8	какой	какой	DET	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Int,Rel	10	acl	10:acl	_
+9	угодно	угодно	ADV	_	Degree=Pos	8	nmod:pronmod	8:nmod:pronmod	_
 10	скоростью	скорость	NOUN	_	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	1	conj	5.1:obl:с:ins	SpaceAfter=No
 11	;	;	PUNCT	_	_	30	punct	1:punct	_
 12	тогда	тогда	ADV	_	Degree=Pos|PronType=Dem	30	advmod	30:advmod	pos="ADVPRO"|_
@@ -76521,7 +76521,7 @@
 12	было	быть	VERB	_	Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
 13	,	,	PUNCT	_	_	22	punct	22:punct	_
 14	и	и	CCONJ	_	_	22	cc	22:cc	_
-15	судить	судить	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	22	obl	22:obl	_
+15	судить	судить	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	22	acl	22:acl	_
 16	Галилея	Галилей	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|NameType=Sur|Number=Sing	15	obj	15:obj	_
 17	за	за	ADP	_	_	18	case	18:case	_
 18	атомизм	атомизм	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	15	obl	15:obl:за:acc	_
@@ -95740,7 +95740,7 @@
 5	"	"	PUNCT	_	_	4	punct	4:punct	_
 6	я	я	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	4:nsubj	_
 7	без	без	ADP	_	_	8	case	8:case	_
-8	малого	малый	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	10	obl	10:obl:без:gen	_
+8	малого	малый	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	10	nmod	10:nmod:без:gen	_
 9	10	10	NUM	_	NumForm=Digit|NumType=Card	10	nummod	10:nummod	_
 10	лет	год	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	4	obl:tmod	4:obl:acc	SpaceAfter=No
 11	,	,	PUNCT	_	_	13	punct	13:punct	_
@@ -106138,7 +106138,7 @@
 17	,	,	PUNCT	_	_	22	punct	22:punct	_
 18	но	но	CCONJ	_	_	22	cc	22:cc	_
 19	они	они	PRON	_	Case=Nom|Number=Plur|Person=3|PronType=Prs	22	nsubj	22:nsubj	_
-20	мало	мало	ADV	_	Degree=Pos	21	obl:pronmod	21:obl:pronmod	_
+20	мало	мало	ADV	_	Degree=Pos	21	nmod:pronmod	21:nmod:pronmod	_
 21	что	что	PRON	_	Animacy=Inan|Case=Acc|PronType=Int,Rel	22	obj	22:obj	_
 22	могут	мочь	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	0:root|4:conj	SpaceAfter=No
 23	.	.	PUNCT	_	_	4	punct	4:punct	_
@@ -110279,7 +110279,7 @@
 
 # sent_id = uppsalaKorp_261.xml_5
 # text = Редко кому аплодировали.
-1	Редко	редко	ADV	_	Degree=Pos	2	obl:pronmod	2:obl:pronmod	_
+1	Редко	редко	ADV	_	Degree=Pos	2	nmod:pronmod	2:nmod:pronmod	_
 2	кому	кто	PRON	_	Animacy=Anim|Case=Dat|PronType=Int,Rel	3	iobj	3:iobj	_
 3	аплодировали	аплодировать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
 4	.	.	PUNCT	_	_	3	punct	3:punct	_
@@ -121789,7 +121789,7 @@
 8	в	в	ADP	_	_	9	case	9:case	_
 9	истории	история	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	6	nmod	6:nmod:в:acc	SpaceAfter=No
 10	,	,	PUNCT	_	_	13	punct	13:punct	_
-11	мало	мало	ADV	_	Degree=Pos	12	obl:pronmod	12:obl:pronmod	_
+11	мало	мало	ADV	_	Degree=Pos	12	nmod:pronmod	12:nmod:pronmod	_
 12	что	что	PRON	_	Animacy=Inan|Case=Nom|PronType=Int,Rel	13	nsubj	13:nsubj	_
 13	изменилось	измениться	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	3	parataxis	3:parataxis	_
 14	в	в	ADP	_	_	16	case	16:case	_
@@ -129336,7 +129336,7 @@
 10	перспективе	перспектива	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	6	obl	6:obl:в:loc	SpaceAfter=No
 11	,	,	PUNCT	_	_	2	punct	2:punct	_
 12	очень	очень	ADV	_	Degree=Pos	13	advmod	13:advmod	_
-13	мало	мало	ADV	_	Degree=Pos	14	obl:pronmod	14:obl:pronmod	_
+13	мало	мало	ADV	_	Degree=Pos	14	nmod:pronmod	14:nmod:pronmod	_
 14	кто	кто	PRON	_	Animacy=Anim|Case=Nom|PronType=Int,Rel	15	nsubj	15:nsubj	_
 15	верит	верить	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
 16	.	.	PUNCT	_	_	15	punct	15:punct	_
@@ -129566,7 +129566,7 @@
 4	,	,	PUNCT	_	_	10	punct	10:punct	_
 5	в	в	ADP	_	_	7	case	7:case	_
 6	том	тот	DET	_	Case=Loc|Gender=Neut|Number=Sing|PronType=Dem	7	det	7:det	_
-7	числе	число	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	10	obl	10:obl:в:loc	_
+7	числе	число	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	10	nmod	10:nmod:в:loc	_
 8	и	и	PART	_	_	10	advmod	10:advmod	_
 9	на	на	ADP	_	_	10	case	10:case	_
 10	те	тот	DET	_	Case=Acc|Number=Plur|PronType=Dem	3	conj	1:nmod:на:acc|3:conj|13:nsubj	SpaceAfter=No
@@ -141232,7 +141232,7 @@
 3	останавливать	останавливать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	1	csubj	1:csubj	_
 4	и	и	CCONJ	_	_	5	cc	5:cc	_
 5	возвращать	возвращать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	3	conj	1:csubj|3:conj	_
-6	неизвестно	неизвестный	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	7	obl:pronmod	7:obl:pronmod	_
+6	неизвестно	неизвестный	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	7	nmod:pronmod	7:nmod:pronmod	_
 7	откуда	откуда	ADV	_	Degree=Pos	5	advmod	5:advmod	_
 8	долги	долг	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	5	obj	5:obj	SpaceAfter=No
 9	.	.	PUNCT	_	_	1	punct	1:punct	_
@@ -148853,9 +148853,9 @@
 1	Кругом	кругом	ADV	_	Degree=Pos	0	root	0:root	_
 2	были	быть	AUX	_	Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	1	cop	1:cop	_
 3	не	не	PART	_	Polarity=Neg	4	advmod	4:advmod	_
-4	дай	дать	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin|Voice=Act	6	obl:pronmod	6:obl:pronmod	_
+4	дай	дать	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin|Voice=Act	6	nmod:pronmod	6:nmod:pronmod	_
 5	бог	бог	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	4:nsubj	_
-6	какие	какой	DET	_	Case=Nom|Number=Plur|PronType=Rel	7	det	7:det	_
+6	какие	какой	DET	_	Case=Nom|Number=Plur|PronType=Rel	7	acl	7:acl	_
 7	веселенькие	веселенький	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	8	amod	8:amod	_
 8	домики	домик	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	1	nsubj	1:nsubj	_
 9	с	с	ADP	_	_	11	case	11:case	_
@@ -149194,7 +149194,7 @@
 6	выходом	выход	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	4	nmod	4:nmod:за:ins	_
 7	кошенили	кошениль	NOUN	_	Animacy=Anim|Case=Gen|Gender=Fem|Number=Sing	6	nmod	6:nmod:gen	_
 8	-	-	PUNCT	_	_	7	punct	7:punct	_
-9	мало	мало	NUM	_	Case=Nom|NumForm=Word|NumType=Card	10	obl:pronmod	10:obl:pronmod	_
+9	мало	мало	NUM	_	Case=Nom|NumForm=Word|NumType=Card	10	nmod:pronmod	10:nmod:pronmod	_
 10	кому	кто	PRON	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing|PronType=Rel	11	iobj	11:iobj	_
 11	известной	известный	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	13	acl	13:acl	_
 12	насекомой	насекомый	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	13	amod	13:amod	_
@@ -149695,7 +149695,7 @@
 61	,	,	PUNCT	_	_	63	punct	63:punct	_
 62	о	о	ADP	_	_	63	case	63:case	_
 63	чем	что	PRON	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing|PronType=Rel	24	conj	21:parataxis|24:conj	_
-64	угодно	угодно	ADV	_	Degree=Pos	63	obl:pronmod	63:obl:pronmod	SpaceAfter=No
+64	угодно	угодно	ADV	_	Degree=Pos	63	nmod:pronmod	63:nmod:pronmod	SpaceAfter=No
 65	…	…	PUNCT	_	_	1	punct	1:punct	_
 
 # Added to SynTagRus 2015–2020.
@@ -152783,7 +152783,7 @@
 # genre = fiction
 # text = Черт знает куда их заносило!
 1	Черт	черт	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	2:nsubj	_
-2	знает	знать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	obl:pronmod	3:obl:pronmod	_
+2	знает	знать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	nmod:pronmod	3:nmod:pronmod	_
 3	куда	куда	ADV	_	Degree=Pos	5	advmod	5:advmod	_
 4	их	они	PRON	_	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	5:obj	_
 5	заносило	заносить	VERB	_	Aspect=Imp|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	SpaceAfter=No
@@ -156046,7 +156046,7 @@
 8	одаривая	одаривать	VERB	_	Aspect=Imp|Tense=Pres|VerbForm=Conv|Voice=Act	2	advcl	2:advcl	_
 9	им	оно	PRON	_	Case=Ins|Gender=Neut|Number=Sing|Person=3|PronType=Prs	8	iobj	8:iobj	_
 10	кого	кто	PRON	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	8	obj	8:obj	_
-11	захочет	захотеть	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	10	obl:pronmod	10:obl:pronmod	_
+11	захочет	захотеть	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	10	nmod:pronmod	10:nmod:pronmod	_
 12	лет	год	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	8	obl:tmod	8:obl:tmod	_
 13	тысячи	тысяча	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	12	nummod	12:nummod	_
 14	на	на	ADP	_	_	13	case	13:case	_
@@ -162705,7 +162705,7 @@
 14	,	,	PUNCT	_	_	21	punct	21:punct	_
 15	в	в	ADP	_	_	17	case	17:case	_
 16	том	тот	DET	_	Case=Loc|Gender=Neut|Number=Sing|PronType=Dem	17	det	17:det	_
-17	числе	число	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	21	obl	21:obl:в:loc	_
+17	числе	число	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	21	nmod	21:nmod:в:loc	_
 18	более	более	ADV	_	Degree=Cmp	20	advmod	20:advmod	_
 19	6	6	NUM	_	NumForm=Digit|NumType=Card	20	nummod	20:nummod	_
 20	тысяч	тысяча	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	21	nummod	21:nummod	_
@@ -164609,7 +164609,7 @@
 # genre = fiction
 # text = Что угодно, только не смех…
 1	Что	что	PRON	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	0	root	0:root	_
-2	угодно	угодно	ADV	_	Degree=Pos	1	obl:pronmod	1:obl:pronmod	SpaceAfter=No
+2	угодно	угодно	ADV	_	Degree=Pos	1	nmod:pronmod	1:nmod:pronmod	SpaceAfter=No
 3	,	,	PUNCT	_	_	6	punct	6:punct	_
 4	только	только	PART	_	_	5	advmod	5:advmod	_
 5	не	не	PART	_	Polarity=Neg	6	advmod	6:advmod	_
@@ -171432,7 +171432,7 @@
 # genre = nonfiction
 # text = Если нет - то нет.
 1	Если	если	SCONJ	_	_	2	mark	2:mark	_
-2	нет	нет	PART	_	Polarity=Neg	5	obl	5:obl	_
+2	нет	нет	PART	_	Polarity=Neg	5	advcl	5:advcl:если	_
 3	-	-	PUNCT	_	_	2	punct	2:punct	_
 4	то	то	SCONJ	_	_	5	mark	5:mark	_
 5	нет	нет	PART	_	Polarity=Neg	0	root	0:root	SpaceAfter=No
@@ -173123,7 +173123,7 @@
 # genre = nonfiction
 # text = Да мало ли кто отсюда родом!
 1	Да	да	CCONJ	_	_	2	cc	2:cc	_
-2	мало	мало	ADV	_	Degree=Pos	4	obl:pronmod	4:obl:pronmod	_
+2	мало	мало	ADV	_	Degree=Pos	4	nmod:pronmod	4:nmod:pronmod	_
 3	ли	ли	PART	_	_	2	advmod	2:advmod	_
 4	кто	кто	PRON	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	6	nsubj	6:nsubj	_
 5	отсюда	отсюда	ADV	_	Degree=Pos|PronType=Dem	6	advmod	6:advmod	pos="ADVPRO"|_
@@ -180214,7 +180214,7 @@
 # sent_id = 2020_RFFIInstrument_yazyka_1.xml_347
 # genre = fiction
 # text = Мало ли кто как выглядит: из этого еще ровным счетом ничего не следует.
-1	Мало	мало	ADV	_	Degree=Pos	3	obl:pronmod	3:obl:pronmod	_
+1	Мало	мало	ADV	_	Degree=Pos	3	nmod:pronmod	3:nmod:pronmod	_
 2	ли	ли	PART	_	_	1	advmod	1:advmod	_
 3	кто	кто	PRON	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	5	nsubj	5:nsubj	_
 4	как	как	ADV	_	Degree=Pos	5	advmod	5:advmod	_
@@ -181727,19 +181727,19 @@
 # sent_id = 2020_RFFIInstrument_yazyka_1.xml_442
 # genre = fiction
 # text = Михаила Алексеевича в тот момент не было в Отделе рукописей, а я - я просто хотел посмотреть, как это сделает Наталья Николаевна.
-1	Михаила	Михаил	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|NameType=Giv|Number=Sing	9	nsubj	9:nsubj	_
+1	Михаила	Михаил	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|NameType=Giv|Number=Sing	7	nsubj	7:nsubj	_
 2	Алексеевича	Алексеевич	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|NameType=Pat|Number=Sing	1	flat:name	1:flat:name	_
 3	в	в	ADP	_	_	5	case	5:case	_
 4	тот	тот	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|PronType=Dem	5	det	5:det	_
-5	момент	момент	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	9	obl:tmod	9:obl:в:acc	_
+5	момент	момент	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	7	obl:tmod	7:obl:в:acc	_
 6	не	не	PART	_	Polarity=Neg	9	advmod	9:advmod	_
-7	было	быть	AUX	_	Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	9:cop	_
+7	было	быть	AUX	_	Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	0	root	0:root	_
 8	в	в	ADP	_	_	9	case	9:case	_
-9	Отделе	отдел	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	0	root	0:root	_
+9	Отделе	отдел	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	7:obl	_
 10	рукописей	рукопись	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	9	nmod	9:nmod:gen	SpaceAfter=No
 11	,	,	PUNCT	_	_	13	punct	13:punct	_
 12	а	а	CCONJ	_	_	13	cc	13:cc	_
-13	я	я	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	conj	0:root|9:conj	_
+13	я	я	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	conj	0:root|7:conj	_
 14	-	-	PUNCT	_	_	13	punct	13:punct	_
 15	я	я	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	17	nsubj	17:nsubj|18:nsubj	_
 16	просто	просто	PART	_	_	17	advmod	17:advmod	_
@@ -181751,7 +181751,7 @@
 22	сделает	сделать	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	18	ccomp	18:ccomp	_
 23	Наталья	Наталья	PROPN	_	Animacy=Anim|Case=Nom|Gender=Fem|NameType=Giv|Number=Sing	22	nsubj	22:nsubj	_
 24	Николаевна	Николаевна	PROPN	_	Animacy=Anim|Case=Nom|Gender=Fem|NameType=Pat|Number=Sing	23	flat:name	23:flat:name	SpaceAfter=No
-25	.	.	PUNCT	_	_	9	punct	9:punct	_
+25	.	.	PUNCT	_	_	7	punct	7:punct	_
 
 # Added to SynTagRus 2015–2020.
 # sent_id = 2020_RFFIInstrument_yazyka_1.xml_443
