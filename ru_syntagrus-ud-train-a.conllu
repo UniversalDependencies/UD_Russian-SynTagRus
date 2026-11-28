@@ -248116,7 +248116,7 @@
 16	источников	источник	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	12	nmod	12:nmod:gen	_
 17	энергии	энергия	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	16	nmod	16:nmod:gen	SpaceAfter=No
 18	:	:	PUNCT	_	_	20	punct	17:punct	_
-19	как	как	SCONJ	_	_	23	cc	23:cc	_
+19	как	как	SCONJ	_	_	20	cc	20:cc	_
 20	ветрогенератора	ветрогенератор	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	17	parataxis	17:parataxis	SpaceAfter=No
 21	,	,	PUNCT	_	_	23	punct	23:punct	_
 22	солнечных	солнечный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	23	amod	23:amod	_

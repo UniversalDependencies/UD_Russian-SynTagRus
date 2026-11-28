@@ -230883,7 +230883,7 @@
 11	существенным	существенный	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	12	amod	12:amod	_
 12	образом	образ	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	13	obl	13:obl:ins	_
 13	отстаем	отставать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	1:ccomp	_
-14	как	как	SCONJ	_	_	23	cc	23:cc	_
+14	как	как	SCONJ	_	_	16	cc	16:cc	_
 15	от	от	ADP	_	_	16	case	16:case	_
 16	тех	тот	DET	_	Case=Gen|Number=Plur|PronType=Dem	13	acl	13:acl|20:nsubj	deprel="det"|SpaceAfter=No
 17	,	,	PUNCT	_	_	20	punct	20:punct	_
@@ -230897,7 +230897,7 @@
 25	так	так	ADV	_	Degree=Pos|ExtPos=CCONJ|PronType=Dem	28	cc	28:cc	pos="ADVPRO"|_
 26	и	и	PART	_	_	25	fixed	25:fixed	_
 27	от	от	ADP	_	_	28	case	28:case	_
-28	тех	тот	DET	_	Case=Gen|Number=Plur|PronType=Dem	23	acl	23:acl	deprel="det"|SpaceAfter=No
+28	тех	тот	DET	_	Case=Gen|Number=Plur|PronType=Dem	16	conj	13:acl|16:conj	deprel="det"|SpaceAfter=No
 29	,	,	PUNCT	_	_	35	punct	35:punct	_
 30	чья	чей	DET	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Int,Rel	31	det	31:det	_
 31	колея	колея	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	35	nsubj	35:nsubj	_

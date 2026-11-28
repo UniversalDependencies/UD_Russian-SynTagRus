@@ -52477,7 +52477,7 @@
 2	них	они	PRON	_	Case=Gen|Number=Plur|Person=3|PronType=Prs	0	root	0:root	_
 3	-	-	PUNCT	_	_	4	punct	4:punct	_
 4	высказывания	высказывание	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	2	nsubj	2:nsubj	_
-5	как	как	SCONJ	_	_	12	cc	12:cc	_
+5	как	как	SCONJ	_	_	7	cc	7:cc	_
 6	знаменитых	знаменитый	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	7	amod	7:amod	_
 7	экономистов	экономист	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	4	nmod	4:nmod:gen	SpaceAfter=No
 8	,	,	PUNCT	_	_	9	punct	9:punct	_
@@ -52488,7 +52488,7 @@
 13	,	,	PUNCT	_	_	16	punct	16:punct	_
 14	так	так	ADV	_	Degree=Pos|ExtPos=CCONJ|PronType=Dem	16	cc	16:cc	pos="ADVPRO"|_
 15	и	и	PART	_	_	14	fixed	14:fixed	_
-16	писателей	писатель	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	10	conj	9:nmod:gen|10:conj	SpaceAfter=No
+16	писателей	писатель	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	7	conj	4:nmod:gen|7:conj	SpaceAfter=No
 17	,	,	PUNCT	_	_	19	punct	19:punct	_
 18	от	от	ADP	_	_	19	case	19:case	_
 19	Гомера	Гомер	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|NameType=Giv|Number=Sing	16	nmod	16:nmod:от:gen	_
